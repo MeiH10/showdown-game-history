@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy – Showdown Game History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><a class="brand" href="./">Showdown Game History</a></header>
+  <main>
+    <section class="panel">
+      <h1>Privacy policy</h1>
+      <p class="muted">For the Showdown Game History browser extension and this website. Last updated 22 December 2026.</p>
+
+      <h2>What the extension makes public</h2>
+      <p>When a battle you play on play.pokemonshowdown.com ends, the extension asks Pokémon Showdown to save it as an official <strong>public replay</strong>. It then adds the game to a public history that anyone can look up by username. The replay and the history show both players' Showdown usernames, the format, the result, rating changes, the date and the teams. Pokémon Showdown's replay also contains the battle's chat.</p>
+      <p>Battles in private rooms, and battles whose replay a player has hidden, are skipped.</p>
+
+      <h2>What the extension sends</h2>
+      <ul>
+        <li><strong>To our server:</strong> the ID of each finished battle's replay, and nothing else. Our server fetches the public replay from Showdown and stores the details listed above.</li>
+        <li><strong>To Pokémon Showdown:</strong> the command that saves the replay. The first time it sees a username, it also searches Showdown's public replays for that username, so past games can be imported.</li>
+      </ul>
+      <p>To notice when your battles end, the extension reads the messages Showdown sends to the page, on your own computer. It does not collect or send your password, private messages or chat, and it does not run on any other site.</p>
+
+      <h2>What is stored on your computer</h2>
+      <p>Your Showdown username, the status of recent battles, and the extension's settings are kept in the browser's extension storage. Removing the extension deletes them.</p>
+
+      <h2>IP addresses</h2>
+      <p>Our server uses a hashed form of your IP address to limit how many requests one connection can make. These records are not linked to usernames or games. They stop being used within an hour and are cleared out as the service runs. Our hosting providers may keep their own standard request logs.</p>
+
+      <h2>What we don't do</h2>
+      <p>No advertising, no analytics, no tracking cookies, and no selling of data. Data is used only to show game histories.</p>
+
+      <h2>Third parties</h2>
+      <p>The database and server function run on Supabase. Replays and Pokémon images are loaded from Pokémon Showdown. Each receives your IP address when your browser contacts it.</p>
+
+      <h2>Stopping, and removing games</h2>
+      <p>Disable or remove the extension to stop saving new games. To have saved games removed from this site, <a href="https://github.com/MeiH10/showdown-game-history/issues">open an issue</a> or use the support contact on the extension's store page. Replays on Pokémon Showdown itself are controlled by Pokémon Showdown.</p>
+    </section>
+  </main>
+  <footer class="foot">Not affiliated with Pokémon Showdown, Nintendo, Game Freak or The Pokémon Company.</footer>
+</body>
+</html>

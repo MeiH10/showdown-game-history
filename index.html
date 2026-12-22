@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Showdown Game History</title>
+  <meta name="description" content="Game history for Pokémon Showdown players: every battle, rating changes and teams.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Showdown Game History</a>
+    <form id="search" class="search" role="search">
+      <label class="sr" for="q">Showdown username</label>
+      <input id="q" name="user" type="search" placeholder="Showdown username" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+      <button type="submit">View</button>
+    </form>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="foot">
+    Not affiliated with Pokémon Showdown. Game data comes from public replays on
+    <a href="https://replay.pokemonshowdown.com/" rel="noopener">replay.pokemonshowdown.com</a>; sprites are served by Showdown.
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
